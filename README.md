@@ -28,7 +28,7 @@ GPT-5.6 was used to design and implement AI-assisted procurement features, while
 
 Setup and testing instructions are included in the Quick Start section below, including Docker startup, database seeding, local service URLs, and demo credentials.
 
-## ✅ v0.7 Enterprise MVP — Feature Complete
+## v0.7 README feature declaration — verification boundary
 
 | Domain | Status |
 |---|---|
@@ -45,7 +45,10 @@ Setup and testing instructions are included in the Quick Start section below, in
 | **RBAC** — Role-based access control (7 roles, 29 permissions) | ✅ |
 | **Multi-Tenant** — SaaS-ready tenant isolation | ✅ |
 
-## Features
+## Features listed by the current project documentation
+
+The following capabilities are described by the repository README and roadmap. Their checkmarks are project-documentation declarations, not independent test evidence or a certification that every end-to-end workflow is production-ready. Consult source code, tests, and current CI runs before relying on a specific capability.
+
 
 - **Supplier Management** — Onboard, approve, block, and risk-score suppliers
 - **Sourcing** — RFQ/RFP events with supplier bidding and award
@@ -97,11 +100,9 @@ python -m app.db.seed
 
 | Username | Password | Role |
 |---|---|---|
-| `admin` | `Admin@12345` | System Admin |
-| `buyer` | `Buyer@12345` | Buyer |
-| `approver` | `Approver@12345` | Approver |
-| `requester` | `Requester@12345` | Requester |
-| `finance` | `Finance@12345` | Finance |
+| Development seed accounts | Passwords are intentionally not reproduced in this public README | Development only |
+
+Inspect the seed implementation for local test setup. These accounts and any default credentials must never be used in a deployed environment.
 
 ## Architecture
 
@@ -276,6 +277,28 @@ Apache 2.0 — see [LICENSE](./LICENSE). Procura AI and ContractEdge are commerc
 - Website: [opens2p.org](https://opens2p.org)
 - Email: opens2p@gmail.com
 - LinkedIn: [linkedin.com/company/opens2p](https://www.linkedin.com/company/opens2p)
+
+## Product identity, repository naming, and ecosystem affiliation
+
+The product identity evidenced by the current README, backend application metadata, migration naming, and architecture documents is **OpenS2P** (Open Source Source-to-Pay platform). The GitHub repository slug is `procurax-enterprise`; a repository slug alone does not establish a product's public brand.
+
+The current README describes **Procura AI** and **ContractEdge** as commercial applications built on the OpenS2P platform. The reviewed repository documentation and source search do not establish that **ProcuraX** is the official name of OpenS2P, a separate application, or an umbrella brand. That relationship remains unconfirmed and must not be inferred from the repository slug. Until the owner confirms it, this repository is documented as the **OpenS2P** codebase hosted at `procurax-enterprise`.
+
+The repository declares **Apache License 2.0**. This does not make all third-party dependencies, copied materials, trademarks, or separately distributed products Apache-licensed. Preserve upstream notices and evaluate each dependency and bundled artifact under its own license. The M.GH.AL affiliation below does not claim exclusive ownership of upstream or third-party code.
+
+## M.GH.AL Technology Ecosystem
+
+**Part of the M.GH.AL Technology Ecosystem.**
+
+**Developed and maintained by Mohammed Ghaleb Alaosimi.** This attribution describes the repository's organizational stewardship and documentation context; it does not supersede the Apache 2.0 license, third-party copyrights, upstream provenance, or the rights of contributors.
+
+- Portfolio: https://mghalaosimi-web.vercel.app
+- GitHub: https://github.com/mghalaosimi-web
+- LinkedIn: https://www.linkedin.com/in/mohammed-alaosimi-038155443/
+- ORCID: https://orcid.org/0009-0000-6007-3170
+- Credly: https://www.credly.com/users/mohammed-ghaleb-al-aosimi
+- Instagram: https://www.instagram.com/q_v94/
+- TikTok: https://www.tiktok.com/@m.gh.al.2006
 
 ---
 
