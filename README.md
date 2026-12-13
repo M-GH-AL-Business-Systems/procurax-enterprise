@@ -1,6 +1,6 @@
 <div align="center">
-  <h1>OpenS2P</h1>
-  <p><strong>Enterprise Open-Source Source-to-Pay Platform</strong></p>
+  <h1>Procurax Enterprise</h1>
+  <p><strong>Enterprise Source-to-Pay Management Platform</strong></p>
   <p>
     <a href="#-quick-start">Quick Start</a> •
     <a href="#-architecture">Architecture</a> •
@@ -18,13 +18,13 @@
 
 ---
 
-**OpenS2P v0.7 Enterprise MVP** is a modern, open-source Source-to-Pay (S2P) platform built for the enterprise. It covers the complete procurement lifecycle — from supplier onboarding through invoice payment — with AI-powered intelligence embedded at every step.
+**Procurax Enterprise** is my enterprise Source-to-Pay project within M.GH.AL Business Systems. Its current technical foundation is documented in this repository as **OpenS2P v0.7.0**. The platform scope covers supplier onboarding, contracts, procurement workflows, receiving, invoice matching, audit trails and related enterprise operations.
 
 ## OpenAI Build Week
 
-OpenS2P was built with OpenAI GPT-5.6 and Codex.
+The current OpenS2P technical foundation was built with AI-assisted engineering tools, including OpenAI GPT-5.6 and Codex, as recorded in the underlying project documentation.
 
-GPT-5.6 was used to design and implement AI-assisted procurement features, while Codex accelerated development by assisting with architecture, FastAPI endpoints, SQLAlchemy models, database migrations, debugging, documentation, and testing.
+I use the repository's existing technical documentation to track the architecture, FastAPI endpoints, SQLAlchemy models, database migrations, debugging, documentation and test workflows that form the current foundation.
 
 Setup and testing instructions are included in the Quick Start section below, including Docker startup, database seeding, local service URLs, and demo credentials.
 
@@ -280,9 +280,11 @@ Apache 2.0 — see [LICENSE](./LICENSE). Procura AI and ContractEdge are commerc
 
 ## Product identity, repository naming, and ecosystem affiliation
 
-The product identity evidenced by the current README, backend application metadata, migration naming, and architecture documents is **OpenS2P** (Open Source Source-to-Pay platform). The GitHub repository slug is `procurax-enterprise`; a repository slug alone does not establish a product's public brand.
+## Product identity and technical foundation
 
-The current README describes **Procura AI** and **ContractEdge** as commercial applications built on the OpenS2P platform. The reviewed repository documentation and source search do not establish that **ProcuraX** is the official name of OpenS2P, a separate application, or an umbrella brand. That relationship remains unconfirmed and must not be inferred from the repository slug. Until the owner confirms it, this repository is documented as the **OpenS2P** codebase hosted at `procurax-enterprise`.
+I present this project under the M.GH.AL Business Systems product identity **Procurax Enterprise**. The current repository contains the **OpenS2P v0.7.0** technical foundation, which I use as the starting point for the Procurax Enterprise project. The GitHub repository slug is `procurax-enterprise`; the product identity used within the M.GH.AL ecosystem is Procurax Enterprise.
+
+The repository's technical documentation also references Procura AI and ContractEdge as applications associated with the OpenS2P ecosystem. These names remain distinct from the Procurax Enterprise product identity unless a specific relationship is documented in the relevant source files.
 
 The repository declares **Apache License 2.0**. This does not make all third-party dependencies, copied materials, trademarks, or separately distributed products Apache-licensed. Preserve upstream notices and evaluate each dependency and bundled artifact under its own license. The M.GH.AL affiliation below does not claim exclusive ownership of upstream or third-party code.
 
@@ -290,7 +292,7 @@ The repository declares **Apache License 2.0**. This does not make all third-par
 
 **Part of the M.GH.AL Technology Ecosystem.**
 
-**Developed and maintained by Mohammed Ghaleb Alaosimi.** This attribution describes the repository's organizational stewardship and documentation context; it does not supersede the Apache 2.0 license, third-party copyrights, upstream provenance, or the rights of contributors.
+**I develop and maintain Procurax Enterprise within M.GH.AL Business Systems.** This project identity and stewardship do not change the Apache 2.0 license, third-party copyrights, source notices, or the rights of contributors.
 
 - Portfolio: https://mghalaosimi-web.vercel.app
 - GitHub: https://github.com/mghalaosimi-web
